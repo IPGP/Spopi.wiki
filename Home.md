@@ -30,3 +30,9 @@ iface eth0 inet static
         gateway 192.168.2.1
         dns-nameservers 192.168.2.1 8.8.8.8
 ````
+
+## Dependencies
+ ````
+wget https://raw.githubusercontent.com/IPGP/Spopi/master/spopi_install.bash -O /tmp/spopi_install.bash
+sudo bash /tmp/spopi_install.bash
+````
