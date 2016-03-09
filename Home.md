@@ -1,4 +1,4 @@
-Welcome to the Spopi wiki!
+Spopi can only work on Raspberry Pi 2 and 3
 
 # Installation
 
@@ -8,9 +8,19 @@ Download last Raspbian Jessie img [here](https://www.raspberrypi.org/downloads/r
 * [Install Raspbian on Linux](https://www.raspberrypi.org/documentation/installation/installing-images/linux.md)
 * [Install Windows on Linux](https://www.raspberrypi.org/documentation/installation/installing-images/windows.md)
 
-## Network
+Then you can insert the USD card in the Raspberry Pi 2
 
-Configurer le réseau dans /dev/network/interface/ .Par defaut c'est du DHCP sinon, changer l'adresse IP en static avec netmastk et gateway
+## change default keyboard configuration
+sudo raspi-config
+=> International option and change keyboard configuration
+=> expand filesystem
+## Network
+By default Raspbian as DHCP on the network interface. If you want static IP address, you have to modify /dev/network/interface/.
+
+Replace 
+
+
+
 address 192.168.2.12
 netmask 255.255.255.0
 gateway 192.168.2.1
