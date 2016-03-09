@@ -9,10 +9,11 @@ Download last Raspbian Jessie img [here](https://www.raspberrypi.org/downloads/r
 * [Install Windows on Linux](https://www.raspberrypi.org/documentation/installation/installing-images/windows.md)
 Then you can insert the USD card in the Raspberry Pi 2
 
-## Default keyboard configuration is English
+## Default keyboard configuration 
 sudo raspi-config
-=> International option and change keyboard configuration
+=> International option and change keyboard configuration if needed. Default is english
 => expand filesystem
+The Raspberry will then reboot
 
 ## Network
 By default Raspbian as DHCP on the network interface. If you want static IP address, you have to modify /dev/network/interface/:
