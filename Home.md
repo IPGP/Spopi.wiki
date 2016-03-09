@@ -18,8 +18,9 @@ sudo raspi-config
 By default Raspbian as DHCP on the network interface. If you want static IP address, you have to modify /dev/network/interface/:
 
 Replace 
-iface eth0 inet manual
+ iface eth0 inet manual
 by
+    
 auto eth0
 iface eth0 inet static
         address 192.168.2.16
