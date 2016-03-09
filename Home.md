@@ -4,9 +4,9 @@ Welcome to the Spopi wiki!
 
 ## Raspbian 2016-02-26
 Download last Raspbian Jessie img [here](https://www.raspberrypi.org/downloads/raspbian/)
-*[Install Raspbian on Mac](https://www.raspberrypi.org/documentation/installation/installing-images/mac.md)
-*[Install Raspbian on Linux](https://www.raspberrypi.org/documentation/installation/installing-images/linux.md)
-*[Install Windows on Linux](https://www.raspberrypi.org/documentation/installation/installing-images/windows.md)
+* [Install Raspbian on Mac](https://www.raspberrypi.org/documentation/installation/installing-images/mac.md)
+* [Install Raspbian on Linux](https://www.raspberrypi.org/documentation/installation/installing-images/linux.md)
+* [Install Windows on Linux](https://www.raspberrypi.org/documentation/installation/installing-images/windows.md)
 
 ## Network
 
