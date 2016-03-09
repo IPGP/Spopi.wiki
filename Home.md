@@ -2,19 +2,19 @@ Spopi can only work on Raspberry Pi 2 and 3
 
 # Installation
 
-1. Raspbian 2016-02-26
+## Raspbian 2016-02-26
 Download last Raspbian Jessie img [here](https://www.raspberrypi.org/downloads/raspbian/)
 * [Install Raspbian on Mac](https://www.raspberrypi.org/documentation/installation/installing-images/mac.md)
 * [Install Raspbian on Linux](https://www.raspberrypi.org/documentation/installation/installing-images/linux.md)
 * [Install Windows on Linux](https://www.raspberrypi.org/documentation/installation/installing-images/windows.md)
 Then you can insert the USD card in the Raspberry Pi 2
 
-2. Default keyboard configuration is English
+## Default keyboard configuration is English
 sudo raspi-config
 => International option and change keyboard configuration
 => expand filesystem
 
-3. Network
+## Network
 By default Raspbian as DHCP on the network interface. If you want static IP address, you have to modify /dev/network/interface/:
 
 Replace 
