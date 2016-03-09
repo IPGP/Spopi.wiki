@@ -10,19 +10,17 @@ Download last Raspbian Jessie img [here](https://www.raspberrypi.org/downloads/r
 
 Then you can insert the USD card in the Raspberry Pi 2
 
-## change default keyboard configuration
+## Default keyboard configuration
 sudo raspi-config
 => International option and change keyboard configuration
 => expand filesystem
 ## Network
-By default Raspbian as DHCP on the network interface. If you want static IP address, you have to modify /dev/network/interface/.
+By default Raspbian as DHCP on the network interface. If you want static IP address, you have to modify /dev/network/interface/:
 
 Replace 
-
-
-
-address 192.168.2.12
+iface eth0 inet manual
+by
+address 192.168.2.16
 netmask 255.255.255.0
 gateway 192.168.2.1
-On peut aussi mettre le DNS !!!
 dns-nameservers 192.168.2.1 8.8.8.8
