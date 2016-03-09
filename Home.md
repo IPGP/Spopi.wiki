@@ -20,10 +20,11 @@ By default Raspbian as DHCP on the network interface. If you want static IP addr
 Replace 
  iface eth0 inet manual
 by
-    
+````
 auto eth0
 iface eth0 inet static
         address 192.168.2.16
         netmask 255.255.255.0
         gateway 192.168.2.1
         dns-nameservers 192.168.2.1 8.8.8.8
+````
