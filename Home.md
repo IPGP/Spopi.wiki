@@ -36,7 +36,10 @@ iface eth0 inet static
 
 ## Dependencies
  ````
-wget https://raw.githubusercontent.com/IPGP/Spopi/master/spopi_install.bash -O /tmp/spopi_install.bash
+wget -O /tmp/spopi_install.bash https://raw.githubusercontent.com/IPGP/Spopi/master/spopi_install.bash 
+or
+wget -O /tmp/spopi_install.bash https://goo.gl/bEwmmC
+
 bash /tmp/spopi_install.bash
 ````
 
