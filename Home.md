@@ -12,12 +12,13 @@ Then you can insert the µSD card in the Raspberry Pi 2
 
 ## Default keyboard configuration 
 sudo raspi-config
-=> International option and change keyboard configuration if needed. Default is english
+=> International option and change keyboard layout if needed. Default is english
 => expand filesystem
-The Raspberry will then reboot
+
+Then you can reboot the Raspberry 
 
 ## Network
-By default Raspbian as DHCP on the network interface. If you want static IP address, you have to modify /dev/network/interface/:
+By default Raspbian as DHCP on the network interface. If you want static IP address, you have to modify /dev/network/interface/ and
 
 Replace 
 ````
