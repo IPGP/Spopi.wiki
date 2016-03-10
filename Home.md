@@ -18,12 +18,14 @@ sudo raspi-config
 Then you can reboot the Raspberry 
 
 ## Network
-By default Raspbian as DHCP on the network interface. If you want static IP address, you have to modify /dev/network/interface/ and
+To set DHCP on the network interface
+Replace in /dev/network/interface/ 
+````iface eth0 inet manual````
+by
+````iface eth0 inet dhcp````
 
-Replace 
-````
-iface eth0 inet manual
-````
+ If you want static IP address, you have to replace in /dev/network/interface/ 
+````iface eth0 inet manual````
 by
 ````
 auto eth0
