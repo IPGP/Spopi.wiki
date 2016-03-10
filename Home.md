@@ -33,6 +33,10 @@ iface eth0 inet static
         gateway 192.168.2.1
         dns-nameservers 192.168.2.1
 ````
+And then relaunch the network with 
+sudo service networking restart
+Now you can test the network:
+ping www.ipgp.fr
 
 ## Dependencies
  ````
