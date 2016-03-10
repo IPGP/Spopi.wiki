@@ -39,3 +39,10 @@ bash /tmp/spopi_install.bash
 ````
 
 ## Spopi
+
+They are two simple example of Spopi usage in /home/pi/visu:
+### drum-line
+2/3 of the screen with a drum plot and 1/3 of the screen with a line plot
+
+### two-drums
+half of the screen with a station, the other half with another one
