@@ -46,3 +46,5 @@ They are two simple example of Spopi usage in /home/pi/visu:
 
 ### two-drums
 half of the screen with a station, the other half with another one
+
+You can modify them and choose which of those programms will start at the end of /home/pi/visu/screen_on.bash
