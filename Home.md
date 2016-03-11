@@ -63,7 +63,7 @@ half of the screen with a station, the other half with another one
 ### three-lines
 3 line-plot stations
 
-You can modify them and choose which of those programms will start at the end of /home/pi/visu/screen_on.bash
+You can modify them and choose which of those programs will start at the end of /home/pi/visu/screen_on.bash
 
 ## Crontab
 Visualisation is set to start at boot and at 08h00 TU. It will automaticaly stop at 17h00 TU.
