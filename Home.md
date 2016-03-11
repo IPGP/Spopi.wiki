@@ -63,4 +63,5 @@ half of the screen with a station, the other half with another one
 
 You can modify them and choose which of those programms will start at the end of /home/pi/visu/screen_on.bash
 
-## To modify th settings, you can either connect to the Raspberry with ssh or [change tty](http://www.ehow.com/how_7765949_switch-tty.html)
+## Modify the settings ==
+You can either connect to the Raspberry with ssh (user is pi and default password is raspberry) or [change tty](http://www.ehow.com/how_7765949_switch-tty.html)
