@@ -66,7 +66,8 @@ half of the screen with a station, the other half with another one
 You can modify them and choose which of those programms will start at the end of /home/pi/visu/screen_on.bash
 
 ## Crontab
-Visualisation will start at boot and crons are also installed. You can change start and end of visualisation by editing the crontab:
+Visualisation is set to start at boot and at 08h00 TU. It will automaticaly stop at 17h00 TU.
+You can change start and end of visualisation by editing the crontab:
 ````crontab -e````
 
 ## Modify the settings 
