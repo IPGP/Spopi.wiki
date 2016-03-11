@@ -61,5 +61,6 @@ half of the screen with a station, the other half with another one
 ### three-lines
 3 line-plot stations
 
-
 You can modify them and choose which of those programms will start at the end of /home/pi/visu/screen_on.bash
+
+## To modify th settings, you can either connect to the Raspberry with ssh or [change tty](http://www.ehow.com/how_7765949_switch-tty.html)
