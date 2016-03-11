@@ -38,7 +38,7 @@ iface eth0 inet static
 And then relaunch the network with 
 ````sudo service networking restart````
 Now you can test the network:
-ping www.ipgp.fr
+````ping www.ipgp.fr````
 
 ## Spopi installation
  ````
