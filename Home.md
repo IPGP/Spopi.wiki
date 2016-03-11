@@ -40,7 +40,7 @@ And then relaunch the network with
 Now you can test the network:
 ping www.ipgp.fr
 
-## Dependencies
+## Spopi installation
  ````
 wget -O /tmp/spopi_install.bash https://raw.githubusercontent.com/IPGP/Spopi/master/spopi_install.bash 
 or
@@ -48,6 +48,8 @@ wget -O /tmp/spopi_install.bash https://goo.gl/bEwmmC
 
 bash /tmp/spopi_install.bash
 ````
+It last between 10 and 20 minutes. At the end, you just have to reboot and enjoy !
+````sudo reboot````
 
 ## Spopi
 
