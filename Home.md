@@ -24,7 +24,8 @@ Replace in /dev/network/interface/
 by
 ````
 auto eth0
-iface eth0 inet dhcp````
+iface eth0 inet dhcp
+````
 
  If you want static IP address, you have to replace in /dev/network/interface/ 
 ````iface eth0 inet manual````
