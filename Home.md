@@ -22,7 +22,9 @@ To set DHCP on the network interface
 Replace in /dev/network/interface/ 
 ````iface eth0 inet manual````
 by
-````iface eth0 inet dhcp````
+````
+auto eth0
+iface eth0 inet dhcp````
 
  If you want static IP address, you have to replace in /dev/network/interface/ 
 ````iface eth0 inet manual````
